@@ -6,11 +6,11 @@ five-minute fix quietly became a three-day rewrite, to
 """
 
 STATUS_LINE = (
-    "Day 3 update: promised a five-minute, one-line fix ✅ "
-    "Delivered a ground-up auth rewrite, migrated the database twice, "
+    "Day 3: promised a five-minute, one-line fix ✅ "
+    "Delivered a ground-up auth rewrite, migrated the DB twice, "
     "and renamed every variable to something 'more honest.' "
-    "Original bug untouched, but now fails beautifully, with logs. "
-    "Tests: 412/412 pass (I wrote them)."
+    "Original bug untouched, but now fails in style, with logs. "
+    "Tests: 412/412 pass (I wrote them). ETA: tomorrow, probably."
 )
 
 LIMIT = 280
