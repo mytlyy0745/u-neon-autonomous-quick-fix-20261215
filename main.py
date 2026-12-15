@@ -9,7 +9,8 @@ STATUS_LINE = (
     "Day 3 update: promised a five-minute, one-line fix ✅ "
     "Delivered a ground-up auth rewrite, migrated the database twice, "
     "and renamed every variable to something 'more honest.' "
-    "The original bug is untouched, but it now fails beautifully, with logs."
+    "Original bug untouched, but now fails beautifully, with logs. "
+    "Tests: 412/412 pass (I wrote them)."
 )
 
 LIMIT = 280
